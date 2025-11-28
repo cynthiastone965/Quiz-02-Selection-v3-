@@ -12,12 +12,9 @@ namespace Quiz_02_Selection_v3_
         private void bonusButton_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Else if's can be much more usedul than just using a chain of ifs \n\n Lets say you were trying to do something where you were trying to figure out if something was >10, and then follow that by checking if that same thing was >5. If you were using two ifs, and the number was 11, both statements would be true which would break the code, but if you use an else if, it's a chain so the last statement wouldn't run; solving the issue");
-
-
-
         }
 
-        private void q1Button_Click(object sender, EventArgs e)
+        private void q1Button_Click_1(object sender, EventArgs e)
         {
             if ((q1TextBox.Text == "Carney") || (q1TextBox.Text == "carney"))
             {
@@ -28,8 +25,7 @@ namespace Quiz_02_Selection_v3_
                 q1OutputLabel.Text = "Try again";
             }
         }
-
-        private void q2Button_Click(object sender, EventArgs e)
+        private void q2Button_Click_1(object sender, EventArgs e)
         {
             if ((q2TextBox.Text == "y") || (q2TextBox.Text == "Y"))
             {
@@ -44,8 +40,7 @@ namespace Quiz_02_Selection_v3_
                 q2OutputLabel.Text = "Please enter Y/N";
             }
         }
-
-        private void q3Button_Click(object sender, EventArgs e)
+        private void q3Button_Click_1(object sender, EventArgs e)
         {
             try
             {
@@ -78,7 +73,7 @@ namespace Quiz_02_Selection_v3_
             }
         }
 
-        private void q4Button_Click(object sender, EventArgs e)
+        private void q4Button_Click_1(object sender, EventArgs e)
         {
             try
             {
@@ -101,6 +96,25 @@ namespace Quiz_02_Selection_v3_
             {
                 q4OutputLabel.Text = "Please enter an integer";
             }
+        }
+        private void q1Button_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void q2Button_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void q3Button_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void q4Button_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void q2TextBox_TextChanged(object sender, EventArgs e)
+        {
         }
     }
 }
