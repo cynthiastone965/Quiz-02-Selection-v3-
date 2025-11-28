@@ -69,7 +69,7 @@
             // 
             // label1
             // 
-            label1.Font = new Font("Consolas", 15.75F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Consolas", 15.75F);
             label1.Location = new Point(0, 0);
             label1.Name = "label1";
             label1.Size = new Size(294, 28);
@@ -131,6 +131,7 @@
             q1Button.TabIndex = 7;
             q1Button.Text = "Code Me!";
             q1Button.UseVisualStyleBackColor = true;
+            q1Button.Click += q1Button_Click_1;
             // 
             // q1OutputLabel
             // 
@@ -139,6 +140,7 @@
             q1OutputLabel.Name = "q1OutputLabel";
             q1OutputLabel.Size = new Size(425, 38);
             q1OutputLabel.TabIndex = 8;
+            q1OutputLabel.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // label7
             // 
@@ -163,6 +165,7 @@
             q2OutputLabel.Name = "q2OutputLabel";
             q2OutputLabel.Size = new Size(425, 38);
             q2OutputLabel.TabIndex = 15;
+            q2OutputLabel.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // q2Button
             // 
@@ -172,6 +175,7 @@
             q2Button.TabIndex = 14;
             q2Button.Text = "Code Me!";
             q2Button.UseVisualStyleBackColor = true;
+            q2Button.Click += q2Button_Click_1;
             // 
             // q2TextBox
             // 
@@ -179,6 +183,7 @@
             q2TextBox.Name = "q2TextBox";
             q2TextBox.Size = new Size(100, 26);
             q2TextBox.TabIndex = 13;
+            q2TextBox.TextChanged += q2TextBox_TextChanged;
             // 
             // label10
             // 
@@ -228,6 +233,7 @@
             q3OutputLabel.Name = "q3OutputLabel";
             q3OutputLabel.Size = new Size(584, 38);
             q3OutputLabel.TabIndex = 23;
+            q3OutputLabel.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // q3Button
             // 
@@ -237,6 +243,7 @@
             q3Button.TabIndex = 22;
             q3Button.Text = "Code Me!";
             q3Button.UseVisualStyleBackColor = true;
+            q3Button.Click += q3Button_Click_1;
             // 
             // q3TextBox
             // 
@@ -300,6 +307,7 @@
             q4Button.TabIndex = 28;
             q4Button.Text = "Code Me!";
             q4Button.UseVisualStyleBackColor = true;
+            q4Button.Click += q4Button_Click_1;
             // 
             // parentTextBox
             // 
@@ -346,6 +354,7 @@
             q4OutputLabel.Name = "q4OutputLabel";
             q4OutputLabel.Size = new Size(584, 38);
             q4OutputLabel.TabIndex = 34;
+            q4OutputLabel.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // bonusButton
             // 
@@ -399,7 +408,7 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
-            Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            Font = new Font("Consolas", 12F);
             Margin = new Padding(4);
             Name = "Form1";
             Text = "Quiz 02 - V3";
